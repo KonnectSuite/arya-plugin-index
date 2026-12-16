@@ -31,12 +31,12 @@
       },
       "versions": [
         {
-          "version": "1.0.20",
-          "publishTimestamp": 1797410868,
+          "version": "1.0.21",
+          "publishTimestamp": 1797439601,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-arya-computer-use",
-            "commit": "0d50fc9e47dc04ab93cfe7fe5ebf6c3159e9497b"
+            "commit": "40cb92d007bb352e7656a5b939769cdc8f851b0c"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.3 <0.4.0 || ^0.3.0-rc.2"
@@ -67,12 +67,12 @@
       },
       "versions": [
         {
-          "version": "1.0.1",
-          "publishTimestamp": 1797410869,
+          "version": "1.0.2",
+          "publishTimestamp": 1797439601,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-arya-prompt-improver",
-            "commit": "fdddf45294147f265989f4391d78483fa887c83c"
+            "commit": "9e5f96e3ab3d0748f8ae5e46143bd8d8f299f35b"
           },
           "engines": {
             "dsh": ">=0.2.1 <0.4.0 || ^0.3.0-rc.2"
@@ -104,12 +104,12 @@
       },
       "versions": [
         {
-          "version": "0.4.1",
-          "publishTimestamp": 1797410869,
+          "version": "0.4.2",
+          "publishTimestamp": 1797439601,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-arya-work-hub",
-            "commit": "67f6f77561e74201972c03c8f3e6aba875a1e4af"
+            "commit": "3f747948e64ff8d845d1e1a241e416ad3bdae8c6"
           },
           "engines": {
             "dsh": ">=0.2.1 <0.4.0 || ^0.3.0-rc.2"
@@ -141,12 +141,12 @@
       },
       "versions": [
         {
-          "version": "0.121.1",
-          "publishTimestamp": 1797411352,
+          "version": "0.121.2",
+          "publishTimestamp": 1797439601,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-aryacode-polish",
-            "commit": "27f4eded41d77d9e7548840a0e49ae10dceebeb4"
+            "commit": "d91a9d886fe313d3578f9663817113c9ec6b60c4"
           },
           "engines": {
             "dsh": "^0.2.1-rc.3 || ^0.2.2-alpha.2 || ^0.3.0-rc.2"
@@ -180,12 +180,12 @@
       },
       "versions": [
         {
-          "version": "0.0.1",
-          "publishTimestamp": 1797411115,
+          "version": "0.0.2",
+          "publishTimestamp": 1797439601,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-cadcraft",
-            "commit": "30f90ebf0cc7797c744897bae7d5409fbd2dab1d"
+            "commit": "b1f9668e835aae9446a1254a6e38de92d4297cf9"
           },
           "engines": {
             "dsh": ">=0.2.2-alpha.2 <0.4.0 || ^0.3.0-rc.2"
@@ -230,12 +230,12 @@
       },
       "versions": [
         {
-          "version": "0.112.0",
-          "publishTimestamp": 1797411453,
+          "version": "0.112.1",
+          "publishTimestamp": 1797439601,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-engineering",
-            "commit": "2702ecc96e37dc4041deae2397dccecda10e2efa"
+            "commit": "073276a3af05f965d38c61041412b0a889224440"
           },
           "engines": {
             "dsh": "^0.2.2-alpha.2 || ^0.3.0-rc.2"
@@ -268,12 +268,12 @@
       },
       "versions": [
         {
-          "version": "0.20.2",
-          "publishTimestamp": 1797410870,
+          "version": "0.20.3",
+          "publishTimestamp": 1797439601,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-arya-image-gen",
-            "commit": "e31ce0851daaa20f3a4965aadf233e1277fce5e3"
+            "commit": "6538416a5c09a351dd0ea03ae4d8f6b82b7af74c"
           },
           "engines": {
             "dsh": ">=0.1.7 <1 || ^0.3.0-rc.2"

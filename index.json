@@ -230,12 +230,12 @@
       },
       "versions": [
         {
-          "version": "0.113.0",
-          "publishTimestamp": 1797457642,
+          "version": "0.113.1",
+          "publishTimestamp": 1797459937,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-engineering",
-            "commit": "9d0758d69a1b167c43e3f0ef5a52b316b336ae85"
+            "commit": "5f7cb3a2313c9fa886408b8ac6ece960a953a365"
           },
           "engines": {
             "dsh": "^0.2.2-alpha.2 || ^0.3.0-rc.2"

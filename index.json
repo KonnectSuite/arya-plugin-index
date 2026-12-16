@@ -180,12 +180,12 @@
       },
       "versions": [
         {
-          "version": "0.0.2",
-          "publishTimestamp": 1797439601,
+          "version": "0.0.3",
+          "publishTimestamp": 1797451414,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-cadcraft",
-            "commit": "b1f9668e835aae9446a1254a6e38de92d4297cf9"
+            "commit": "479970a23abc68d96e1287400d300565dcb7595a"
           },
           "engines": {
             "dsh": ">=0.2.2-alpha.2 <0.4.0 || ^0.3.0-rc.2"

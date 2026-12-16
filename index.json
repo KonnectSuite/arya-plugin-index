@@ -1,0 +1,285 @@
+{
+  "format": 1,
+  "title": "AryaCode Plugins",
+  "description": "KonnectSuite plugins for AryaCode / DeepSeek Harness. Every listed version runs on AryaCode 0.3.0-rc.2.",
+  "metadata": {
+    "categories": {},
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "@aryacode/dsh-plugin-arya-computer-use",
+      "title": "Arya Computer Use",
+      "description": "Computer use for DSH/AryaCode: agent-desktop UIA engine, agent-browser web lane, takeover UI with a ghost cursor",
+      "author": "AryaCode",
+      "homepage": "https://github.com/KonnectSuite/dsh-arya-computer-use#readme",
+      "repository": {
+        "url": "https://github.com/KonnectSuite/dsh-arya-computer-use"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "computer-use",
+          "agent-desktop",
+          "uia",
+          "accessibility",
+          "agent-browser",
+          "windows"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.20",
+          "publishTimestamp": 1797410868,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KonnectSuite/dsh-arya-computer-use",
+            "commit": "0d50fc9e47dc04ab93cfe7fe5ebf6c3159e9497b"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.4.0 || ^0.3.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@aryacode/dsh-arya-prompt-improver",
+      "title": "Prompt Improver",
+      "description": "DeepSeek Harness composer button that rewrites your draft into a clearer, more detailed prompt before you send it, with one-click undo and adjustable settings.",
+      "author": "KonnectSuite",
+      "homepage": "https://github.com/KonnectSuite/dsh-arya-prompt-improver#readme",
+      "repository": {
+        "url": "https://github.com/KonnectSuite/dsh-arya-prompt-improver"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "cordis",
+          "prompt",
+          "prompt-engineering",
+          "composer",
+          "ui-plugin"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1797410869,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KonnectSuite/dsh-arya-prompt-improver",
+            "commit": "fdddf45294147f265989f4391d78483fa887c83c"
+          },
+          "engines": {
+            "dsh": ">=0.2.1 <0.4.0 || ^0.3.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@aryacode/dsh-arya-work-hub",
+      "title": "FrommConnect Hub",
+      "description": "FrommConnect Hub — one sidebar entry in DeepSeek Harness / AryaCode for field service calls (time, notes, AI polish, service report PDF) and internal project quote drafts from a Word template.",
+      "author": "FrommConnect",
+      "homepage": "https://github.com/KonnectSuite/dsh-arya-work-hub#readme",
+      "repository": {
+        "url": "https://github.com/KonnectSuite/dsh-arya-work-hub"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "aryacode",
+          "cordis",
+          "ui-plugin",
+          "frommconnect",
+          "service-report",
+          "quote"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.1",
+          "publishTimestamp": 1797410869,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KonnectSuite/dsh-arya-work-hub",
+            "commit": "67f6f77561e74201972c03c8f3e6aba875a1e4af"
+          },
+          "engines": {
+            "dsh": ">=0.2.1 <0.4.0 || ^0.3.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@aryacode/dsh-aryacode-polish",
+      "title": "AryaCode Polish",
+      "description": "AryaCode Polish: one install for the small things that make AryaCode feel finished. One Plugins row, one switch per quality-of-life feature.",
+      "author": "KonnectSuite",
+      "homepage": "https://github.com/KonnectSuite/dsh-aryacode-polish#readme",
+      "repository": {
+        "url": "https://github.com/KonnectSuite/dsh-aryacode-polish"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "deepseek-harness",
+          "cordis",
+          "plugin",
+          "bundle",
+          "polish",
+          "quality-of-life",
+          "cost",
+          "usage"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.121.1",
+          "publishTimestamp": 1797411352,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KonnectSuite/dsh-aryacode-polish",
+            "commit": "27f4eded41d77d9e7548840a0e49ae10dceebeb4"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.3 || ^0.2.2-alpha.2 || ^0.3.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@aryacode/dsh-cadcraft",
+      "title": "CadCraft",
+      "description": "CadCraft drawings for DeepSeek Harness (AryaCode): open a DWG or DXF in the viewer, press Open in CadCraft to edit it on the CadCraft canvas, let the agent work the same file through the CadCraft command line, and install what the machine lacks.",
+      "author": "KonnectSuite",
+      "homepage": "https://github.com/KonnectSuite/dsh-cadcraft#readme",
+      "repository": {
+        "url": "https://github.com/KonnectSuite/dsh-cadcraft"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "aryacode",
+          "cordis",
+          "cadcraft",
+          "cad",
+          "dwg",
+          "dxf",
+          "electrical",
+          "drawings"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.0.1",
+          "publishTimestamp": 1797411115,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KonnectSuite/dsh-cadcraft",
+            "commit": "30f90ebf0cc7797c744897bae7d5409fbd2dab1d"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-alpha.2 <0.4.0 || ^0.3.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@aryacode/dsh-engineering",
+      "title": "AryaCode Engineering",
+      "description": "Engineering bundle: Studio 5000 L5X, FactoryTalk View ME, FactoryTalk Optix, MotionWorks IEC, DXF/DWG drawing previews and RSLogix 500/5 migration - one install, one row per toolchain.",
+      "author": "AryaCode",
+      "homepage": "https://github.com/KonnectSuite/dsh-engineering#readme",
+      "repository": {
+        "url": "https://github.com/KonnectSuite/dsh-engineering"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "aryacode",
+          "cordis",
+          "plugin",
+          "bundle",
+          "engineering",
+          "automation",
+          "rockwell",
+          "allen-bradley",
+          "studio-5000",
+          "l5x",
+          "rslogix",
+          "plc",
+          "ladder-logic",
+          "factorytalk",
+          "factorytalk-view",
+          "factorytalk-optix",
+          "motionworks",
+          "hmi",
+          "ecad"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.112.0",
+          "publishTimestamp": 1797411453,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KonnectSuite/dsh-engineering",
+            "commit": "2702ecc96e37dc4041deae2397dccecda10e2efa"
+          },
+          "engines": {
+            "dsh": "^0.2.2-alpha.2 || ^0.3.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@aryacode/dsh-arya-image-gen",
+      "title": "Arya Image Gen",
+      "description": "ComfyUI-native image generation for DeepSeek Harness: chat tools, creative canvas, Studio workbench, workflow comparison, and built-in server control.",
+      "author": "AryaCode",
+      "homepage": "https://github.com/KonnectSuite/dsh-arya-image-gen#readme",
+      "repository": {
+        "url": "https://github.com/KonnectSuite/dsh-arya-image-gen"
+      },
+      "metadata": {
+        "keywords": [
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "comfyui",
+          "comfyui-workflow",
+          "image-generation",
+          "ai-image-generation",
+          "local-ai",
+          "workflow"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.20.2",
+          "publishTimestamp": 1797410870,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KonnectSuite/dsh-arya-image-gen",
+            "commit": "e31ce0851daaa20f3a4965aadf233e1277fce5e3"
+          },
+          "engines": {
+            "dsh": ">=0.1.7 <1 || ^0.3.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}

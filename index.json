@@ -141,12 +141,12 @@
       },
       "versions": [
         {
-          "version": "0.121.2",
-          "publishTimestamp": 1797439601,
+          "version": "0.122.0",
+          "publishTimestamp": 1797524985,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-aryacode-polish",
-            "commit": "d91a9d886fe313d3578f9663817113c9ec6b60c4"
+            "commit": "dc155c20da24cd61812a0254c42c75b6287e22eb"
           },
           "engines": {
             "dsh": "^0.2.1-rc.3 || ^0.2.2-alpha.2 || ^0.3.0-rc.2"

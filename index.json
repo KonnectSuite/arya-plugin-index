@@ -11,7 +11,7 @@
     {
       "name": "@aryacode/dsh-plugin-arya-computer-use",
       "title": "Arya Computer Use",
-      "description": "Computer use for DSH/AryaCode: agent-desktop UIA engine, agent-browser web lane, takeover UI with a ghost cursor",
+      "description": "Computer use for DSH/AryaCode: Vercel agent-desktop mcp and agent-browser mcp MCP servers behind a thin policy relay, with a password vault and takeover UI",
       "author": "AryaCode",
       "homepage": "https://github.com/KonnectSuite/dsh-arya-computer-use#readme",
       "repository": {
@@ -31,12 +31,12 @@
       },
       "versions": [
         {
-          "version": "1.0.21",
-          "publishTimestamp": 1797439601,
+          "version": "2.0.0",
+          "publishTimestamp": 1797469177,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-arya-computer-use",
-            "commit": "40cb92d007bb352e7656a5b939769cdc8f851b0c"
+            "commit": "8d2e1a725252fe56f14d7e02937433891ca055a3"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.3 <0.4.0 || ^0.3.0-rc.2"

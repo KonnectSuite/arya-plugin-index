@@ -31,12 +31,12 @@
       },
       "versions": [
         {
-          "version": "2.4.2",
-          "publishTimestamp": 1797600927,
+          "version": "2.4.3",
+          "publishTimestamp": 1797616126,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-arya-computer-use",
-            "commit": "d7ea7f47a6feb3ed6b4f26d87b4606e641276bc2"
+            "commit": "cdb2b9d061683fa88a0e175007511c382ed6446b"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.3 <0.4.0 || ^0.3.0-rc.2"

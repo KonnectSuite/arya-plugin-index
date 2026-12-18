@@ -33,7 +33,7 @@ The jsDelivr address is cached by the CDN for a short time after an update. The 
 | `@aryacode/dsh-cadcraft` | CadCraft | 0.0.3 |
 | `@aryacode/dsh-engineering` | AryaCode Engineering | 0.114.0 |
 | `@aryacode/dsh-arya-image-gen` | Arya Image Gen | 0.20.3 |
-| `@aryacode/dsh-arya-frommskills` | FrommConnect Business Skills | 0.1.0 |
+| `@aryacode/dsh-arya-frommskills` | Fromm Business Skills | 0.1.1 |
 
 Every entry uses `source: { "type": "git", "url": "https://github.com/KonnectSuite/<repo>", "commit": "<40-character sha>" }`, and every `engines.dsh` range admits `0.3.0-rc.2`.
 

@@ -283,8 +283,8 @@
     },
     {
       "name": "@aryacode/dsh-arya-frommskills",
-      "title": "FrommConnect Business Skills",
-      "description": "FrommConnect Business Skills for AryaCode / DeepSeek Harness: 23 Salesforce, Infor M3/CSD, SAP Concur, Motus Miles and Outlook on the web skills served from one cordis plugin — install once, all in the skill catalogue, updates in one place",
+      "title": "Fromm Business Skills",
+      "description": "Fromm Business Skills for AryaCode / DeepSeek Harness: 23 Salesforce, Infor M3/CSD, SAP Concur, Motus Miles and Outlook on the web skills served from one cordis plugin — install once, all in the skill catalogue, updates in one place",
       "author": "AryaCode",
       "homepage": "https://github.com/KonnectSuite/dsh-arya-frommskills#readme",
       "repository": {
@@ -316,6 +316,18 @@
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-arya-frommskills",
             "commit": "7c60998898b9572495fc2841f08c7e5570ff2706"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        },
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1797563268,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KonnectSuite/dsh-arya-frommskills",
+            "commit": "e53d9c1fe64c9ad67a0299257bcf98188cbeefc6"
           },
           "engines": {
             "dsh": "^0.3.0-rc.2"

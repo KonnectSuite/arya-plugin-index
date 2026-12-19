@@ -311,12 +311,12 @@
       },
       "versions": [
         {
-          "version": "0.4.0",
-          "publishTimestamp": 1797632869,
+          "version": "0.4.1",
+          "publishTimestamp": 1797640003,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-arya-frommskills",
-            "commit": "27465c4e4fb9d815ad29105ae06adb686a610e9d"
+            "commit": "9b3e6d7cf9d1889907fc8dc8702eff423ff76f71"
           },
           "engines": {
             "dsh": "^0.3.0-rc.2"

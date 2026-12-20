@@ -26,7 +26,7 @@ The jsDelivr address is cached by the CDN for a short time after an update. The 
 
 | Package | Title | Version |
 | --- | --- | --- |
-| `@aryacode/dsh-plugin-arya-computer-use` | Arya Computer Use | 3.0.1 |
+| `@aryacode/dsh-plugin-arya-computer-use` | Arya Computer Use | 3.1.0 |
 | `@aryacode/dsh-arya-prompt-improver` | Prompt Improver | 1.0.2 |
 | `@aryacode/dsh-arya-work-hub` | FrommConnect Hub | 0.4.2 |
 | `@aryacode/dsh-aryacode-polish` | AryaCode Polish | 0.122.0 |

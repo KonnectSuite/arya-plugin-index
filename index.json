@@ -268,12 +268,12 @@
       },
       "versions": [
         {
-          "version": "0.20.3",
-          "publishTimestamp": 1797439601,
+          "version": "0.20.4",
+          "publishTimestamp": 1797851066,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-arya-image-gen",
-            "commit": "6538416a5c09a351dd0ea03ae4d8f6b82b7af74c"
+            "commit": "b20fb869feaf399466686a83021c4729320686e8"
           },
           "engines": {
             "dsh": ">=0.1.7 <1 || ^0.3.0-rc.2"

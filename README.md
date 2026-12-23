@@ -26,14 +26,14 @@ The jsDelivr address is cached by the CDN for a short time after an update. The 
 
 | Package | Title | Version |
 | --- | --- | --- |
-| `@aryacode/dsh-plugin-arya-computer-use` | Arya Computer Use | 3.2.3 |
+| `@aryacode/dsh-plugin-arya-computer-use` | Arya Computer Use | 3.3.0 |
 | `@aryacode/dsh-arya-prompt-improver` | Prompt Improver | 1.0.2 |
 | `@aryacode/dsh-arya-work-hub` | FrommConnect Hub | 0.4.2 |
 | `@aryacode/dsh-aryacode-polish` | AryaCode Polish | 0.122.0 |
 | `@aryacode/dsh-cadcraft` | CadCraft | 0.0.3 |
 | `@aryacode/dsh-engineering` | AryaCode Engineering | 0.114.0 |
 | `@aryacode/dsh-arya-image-gen` | Arya Image Gen | 0.20.4 |
-| `@aryacode/dsh-arya-frommskills` | Fromm Business Skills | 0.4.3 |
+| `@aryacode/dsh-arya-frommskills` | Fromm Business Skills | 0.4.4 |
 
 Every entry uses `source: { "type": "git", "url": "https://github.com/KonnectSuite/<repo>", "commit": "<40-character sha>" }`, and every `engines.dsh` range admits `0.3.0-rc.2`.
 

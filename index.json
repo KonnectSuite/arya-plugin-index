@@ -284,7 +284,7 @@
     {
       "name": "@aryacode/dsh-arya-frommskills",
       "title": "Fromm Business Skills",
-      "description": "Fromm Business Skills for AryaCode / DeepSeek Harness: 34 Salesforce, Infor M3/CSD, SAP Concur, Motus Miles, Outlook on the web and Paylocity skills served from one cordis plugin, plus the Fromm Admin Assistant agent preset and one suite-wide approval rule (read freely; any write only on the user's yes) — install once, all in the skill catalogue, updates in one place",
+      "description": "Fromm Business Skills for AryaCode / DeepSeek Harness: 35 Salesforce, Infor M3/CSD, SAP Concur, Motus Miles, Outlook on the web and Paylocity skills served from one cordis plugin, plus the Fromm Admin Assistant agent preset — install once, all in the skill catalogue, updates in one place",
       "author": "AryaCode",
       "homepage": "https://github.com/KonnectSuite/dsh-arya-frommskills#readme",
       "repository": {
@@ -311,12 +311,12 @@
       },
       "versions": [
         {
-          "version": "0.4.4",
-          "publishTimestamp": 1797998307,
+          "version": "0.5.0",
+          "publishTimestamp": 1798078241,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-arya-frommskills",
-            "commit": "7374fc218ad91c67c2b96bf7bf0fa80d0a02d471"
+            "commit": "21e1f612bbd786f1fd066992b74ca2751a5803bd"
           },
           "engines": {
             "dsh": "^0.3.0-rc.2"

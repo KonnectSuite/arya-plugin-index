@@ -30,7 +30,7 @@ The jsDelivr address is cached by the CDN for a short time after an update. The 
 | `@aryacode/dsh-arya-prompt-improver` | Prompt Improver | 1.0.2 |
 | `@aryacode/dsh-arya-work-hub` | FrommConnect Hub | 0.4.2 |
 | `@aryacode/dsh-aryacode-polish` | AryaCode Polish | 0.122.0 |
-| `@aryacode/dsh-cadcraft` | CadCraft | 0.0.3 |
+| `@aryacode/dsh-cadcraft` | CadCraft | 0.0.4 |
 | `@aryacode/dsh-engineering` | AryaCode Engineering | 0.114.0 |
 | `@aryacode/dsh-arya-image-gen` | Arya Image Gen | 0.20.4 |
 | `@aryacode/dsh-arya-frommskills` | Fromm Business Skills | 0.5.0 |

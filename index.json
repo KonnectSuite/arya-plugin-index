@@ -323,6 +323,43 @@
           }
         }
       ]
+    },
+    {
+      "name": "@aryacode/dsh-arya-llm-benchmark",
+      "title": "Arya LLM Benchmark Lab",
+      "description": "Benchmark every model AryaCode registers — speed, agent readiness, long context, reasoning, website builds and industrial automation — scored by fixed offline scripts.",
+      "author": "KonnectSuite",
+      "homepage": "https://github.com/KonnectSuite/dsh-arya-llm-benchmark#readme",
+      "repository": {
+        "url": "https://github.com/KonnectSuite/dsh-arya-llm-benchmark"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "aryacode",
+          "cordis",
+          "benchmark",
+          "llm",
+          "model-evaluation",
+          "ui-plugin"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798709752,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KonnectSuite/dsh-arya-llm-benchmark",
+            "commit": "21f7b3d116da82ef6bf2ba3bdc5b29105939bfdc"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.3 || ^0.2.2-alpha.2 || ^0.3.0-rc.2 || ^0.4.0-rc.2"
+          }
+        }
+      ]
     }
   ]
 }

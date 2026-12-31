@@ -20,7 +20,11 @@ git+https://github.com/KonnectSuite/arya-plugin-index.git
 
 4. Discover lists the plugins. Open one and press **Install**.
 
-The jsDelivr address is cached by the CDN for a short time after an update. The Git form always reads the latest commit on the default branch.
+The jsDelivr address is cached by the CDN, and that cache can outlive an update by
+days: after pushing an `index.json` change, purge it with
+`GET https://purge.jsdelivr.net/gh/KonnectSuite/arya-plugin-index@main/index.json`,
+otherwise Discover keeps serving the previous snapshot. The Git form always
+reads the latest commit on the default branch.
 
 ## Plugins
 
@@ -34,8 +38,9 @@ The jsDelivr address is cached by the CDN for a short time after an update. The 
 | `@aryacode/dsh-engineering` | AryaCode Engineering | 0.114.1 |
 | `@aryacode/dsh-arya-image-gen` | Arya Image Gen | 0.20.4 |
 | `@aryacode/dsh-arya-frommskills` | Fromm Business Skills | 0.5.1 |
+| `@aryacode/dsh-arya-llm-benchmark` | Arya LLM Benchmark Lab | 1.0.0 |
 
-Every entry uses `source: { "type": "git", "url": "https://github.com/KonnectSuite/<repo>", "commit": "<40-character sha>" }`, and every `engines.dsh` range admits both `0.3.0-rc.2` and the current `0.4.0-rc.2`.
+Every entry uses `source: { "type": "git", "url": "https://github.com/KonnectSuite/<repo>", "commit": "<40-character sha>" }`. Every `engines.dsh` range admits `0.3.0-rc.2`; as of this commit four entries — Arya Computer Use, FrommConnect Hub, CadCraft and Arya Image Gen — carry ranges that exclude the `0.4.0-rc.2` line, and the remaining five admit both.
 
 `@aryacode/dsh-arya-market` is retired and is not listed.
 
@@ -52,6 +57,7 @@ The file is validated with the harness's own `parseMarketIndex` from `packages/u
 1. Release the plugin: bump its version, commit, and tag.
 2. In `index.json`, add or update that plugin's version entry with the new `version`, `publishTimestamp` and release `commit`.
 3. Re-run the validator before committing.
+4. Push, then purge the CDN cache (`GET https://purge.jsdelivr.net/gh/KonnectSuite/arya-plugin-index@main/index.json`); until the purge lands, AryaCode's Discover keeps listing the previous snapshot.
 
 ## License
 

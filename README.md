@@ -1,6 +1,6 @@
 # AryaCode Plugin Index
 
-`index.json` in this repository is a format-1 plugin index source for AryaCode / DeepSeek Harness (DSH). It lists the KonnectSuite and AryaCode plugins, one entry per plugin, with each entry pinned to the exact Git commit that runs on AryaCode 0.3.0-rc.2.
+`index.json` in this repository is a format-1 plugin index source for AryaCode / DeepSeek Harness (DSH). It lists the KonnectSuite and AryaCode plugins, one entry per plugin, with each entry pinned to the exact Git commit and DSH compatibility range of its latest release.
 
 ## Use it as an index source
 
@@ -29,13 +29,13 @@ The jsDelivr address is cached by the CDN for a short time after an update. The 
 | `@aryacode/dsh-plugin-arya-computer-use` | Arya Computer Use | 3.3.0 |
 | `@aryacode/dsh-arya-prompt-improver` | Prompt Improver | 1.0.2 |
 | `@aryacode/dsh-arya-work-hub` | FrommConnect Hub | 0.4.2 |
-| `@aryacode/dsh-aryacode-polish` | AryaCode Polish | 0.122.0 |
+| `@aryacode/dsh-aryacode-polish` | AryaCode Polish | 0.122.1 |
 | `@aryacode/dsh-cadcraft` | CadCraft | 0.0.4 |
-| `@aryacode/dsh-engineering` | AryaCode Engineering | 0.114.0 |
+| `@aryacode/dsh-engineering` | AryaCode Engineering | 0.114.1 |
 | `@aryacode/dsh-arya-image-gen` | Arya Image Gen | 0.20.4 |
-| `@aryacode/dsh-arya-frommskills` | Fromm Business Skills | 0.5.0 |
+| `@aryacode/dsh-arya-frommskills` | Fromm Business Skills | 0.5.1 |
 
-Every entry uses `source: { "type": "git", "url": "https://github.com/KonnectSuite/<repo>", "commit": "<40-character sha>" }`, and every `engines.dsh` range admits `0.3.0-rc.2`.
+Every entry uses `source: { "type": "git", "url": "https://github.com/KonnectSuite/<repo>", "commit": "<40-character sha>" }`, and every `engines.dsh` range admits both `0.3.0-rc.2` and the current `0.4.0-rc.2`.
 
 `@aryacode/dsh-arya-market` is retired and is not listed.
 

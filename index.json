@@ -67,15 +67,15 @@
       },
       "versions": [
         {
-          "version": "1.0.2",
-          "publishTimestamp": 1797439601,
+          "version": "1.1.0",
+          "publishTimestamp": 1798701440,
           "source": {
             "type": "git",
             "url": "https://github.com/KonnectSuite/dsh-arya-prompt-improver",
-            "commit": "9e5f96e3ab3d0748f8ae5e46143bd8d8f299f35b"
+            "commit": "42a52fe1099ca4cd6f2add322902f4f4c383968c"
           },
           "engines": {
-            "dsh": ">=0.2.1 <0.4.0 || ^0.3.0-rc.2"
+            "dsh": ">=0.2.1 <0.4.0 || ^0.3.0-rc.2 || ^0.4.0-rc.2"
           }
         }
       ]
